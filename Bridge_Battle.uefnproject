@@ -1,0 +1,60 @@
+{
+	"fileVersion": 15,
+	"title": "Bridge_Battle",
+	"description": "",
+	"keyArt": "",
+	"docsUrl": "",
+	"apiAccess": "Private",
+	"compatibilityVersion": "37.51",
+	"requiredRedirectorStartingVersion": "37.00.44765404",
+	"editorPermissions": [],
+	"epicApp": "",
+	"sortPriority": 0,
+	"featureSet": "",
+	"plugins": [
+		{
+			"name": "Bridge_Battle",
+			"bIsRoot": true,
+			"bIsPublic": false
+		}
+	],
+	"dataSets":
+	{
+		"matchmaking":
+		{
+			"maxPlayers": 12,
+			"maxTeamCount": 12,
+			"maxTeamSize": 12,
+			"maxSocialPartySize": 12,
+			"allowJoinInProgress": true,
+			"allowSquadFillOption": false,
+			"islandQueuePrivacy": "Public",
+			"minPlayers": 1,
+			"overtimePlayerTarget": 1,
+			"queueMainDuration": 5,
+			"queueOvertimeDuration": 5,
+			"useSkillBasedMatchmaking": false,
+			"ratingType": "",
+			"version": 1
+		},
+		"experimental":
+		{
+			"sceneGraph":
+			{
+				"bIsSceneGraphSystemAllowed": true,
+				"bEnableOneFilePerEntity": false
+			},
+			"version": 1
+		}
+	},
+	"bindings":
+	{
+		"projectId": "60c8f260-4941-cedb-06b2-12887c2a840a",
+		"modules":
+		{
+			"Bridge_Battle": "b7a6bac9-46f5-12a4-c4c9-55a1781dbc76"
+		},
+		"bSuppressAutomaticVersePathAssignment": false,
+		"projectVersePath": "/senkoo@fortnite.com/Bridge_Battle"
+	}
+}
